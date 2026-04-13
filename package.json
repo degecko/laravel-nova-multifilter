@@ -1,0 +1,19 @@
+{
+    "name": "laravel-nova-multifilter",
+    "private": true,
+    "scripts": {
+        "dev": "npm run development",
+        "development": "mix",
+        "watch": "mix watch",
+        "prod": "npm run production",
+        "production": "mix --production",
+        "nova:install": "npm --prefix='../../vendor/laravel/nova' ci"
+    },
+    "devDependencies": {
+        "laravel-mix": "^6.0",
+        "vue-loader": "^15.10"
+    },
+    "dependencies": {
+        "lodash": "^4.17"
+    }
+}

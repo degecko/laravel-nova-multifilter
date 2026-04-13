@@ -1,0 +1,7 @@
+.multi-filter {
+    width: 20%;
+}
+
+.multi-filter.multi-filter--range {
+    width: 40%;
+}
